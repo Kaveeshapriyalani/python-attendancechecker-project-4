@@ -8,6 +8,7 @@ Original file is located at
 """
 
 student_name = input("Enter student name: ")
+student_course = input("Enter student course: ")
 total_classes = int(input("Enter total classes held: "))
 attended_classes = int(input("Enter classes attended: "))
 
